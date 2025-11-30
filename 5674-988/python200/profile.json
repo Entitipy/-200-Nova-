@@ -1,0 +1,10 @@
+{
+    "name": "조조",
+    "age": 45,
+    "nationality": "위나라",
+    "skill": [
+        "집착",
+        "배신"
+    ],
+    "tobe": true
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"/>
+    <title>Lotto Number Gererator</title>
+    <style>
+        div { text-align: center; }
+    </style>
+</head>
+<html>
+    <body>
+        <div>
+        <h3> 로또번호 추출기</h3>
+        <h4> 대박노리다 쪽박은 차지 말자! </h4>
+           {% for imglink in imgsrc %}
+             {% if imglink == '<br>' %}
+               <br>
+             {% else %}
+               <img src="{{imglink}}" width=50/>
+             {% endif %}
+           {% endfor %}
+        </div>
+    </body>
+</html>
+         
